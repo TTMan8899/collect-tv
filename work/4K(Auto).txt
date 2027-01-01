@@ -11,7 +11,6 @@
 广东卫视4K,http://38.75.136.137:98/gslb/dsdqpub/gdws4k.m3u8?auth=testpub
 广东卫视4K,http://101.35.240.114:88/live.php?id=广东卫视4K
 广东卫视4K,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
-广东卫视4K,http://173.208.212.130:8181/720p/gdwshd.m3u8
 北京纪实8K,http://101.35.240.114:88/brtv8k.php
 北京4K,http://[2409:8087:1:20:20::26]/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226550/1.m3u8?GuardEncType=2&accountinfo=~~V2.0~e2qS8h6u-xp3gd50vNr1sw~_eNUbgU9sJGUcVVduOMKhafLvQUgE_zlz_7pvDimJNPPFD3HVWEytEVyliOxehfe%2CEND
 苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
@@ -30,6 +29,8 @@
 苏州4K,http://live-auth.51kandianshi.com/szgd/csztv4k_fhd.m3u8
 苏州4K,http://live-auth.51kandianshi.com/szgd/csztv4k_fhd.flv
 苏州4K,http://8.138.7.223/so/tool/live/20261103220518_00009.m3u8
+苏州4K,http://8.138.7.223/so/tool/live/20261103220518_00010.m3u8
+苏州4K,http://8.138.7.223/so/tool/live/20261103220518_00007.m3u8
 苏州4K,http://106.53.99.30/tv/api.php?id=sztv4k
 河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
 河北4K,http://106.53.99.30/tv/api.php?id=hebtv4k
